@@ -1,0 +1,5 @@
+{
+  "name": "QueueSmart AI",
+  "description": "A smart queue analyzer for college students to manage their time efficiently at canteens, libraries, and campus offices using Gemini AI.",
+  "requestFramePermissions": []
+}
